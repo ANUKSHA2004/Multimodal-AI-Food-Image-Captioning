@@ -41,10 +41,6 @@ and integrates it with existing textual records.
 - Preserve existing JSON records during enrichment.
 - Prepare datasets for downstream AI applications.
 
-## 🏗️ System Architecture
-
-![System Architecture](assets/multimodal_architecture.png)
-
 ### Architecture Components
 
 | Component | Responsibility |
@@ -138,9 +134,7 @@ descriptions using recipe names as contextual information.
 - Identify corresponding food images.
 - Visualize sample images.
 
-![Recipe Data](assets/recipe_data.png)
 
-![Food Image](assets/food_image.png)
 
 #### Step 2 – Vision Model Configuration
 
@@ -162,7 +156,6 @@ The food captioning prompt focuses on:
 - Garnishing
 - Portion size
 
-![Generated Caption](assets/generated_caption.png)
 
 #### Step 4 – Batch Image Captioning
 
@@ -170,7 +163,7 @@ The application iterates through recipe records, generates
 captions, and stores the results in an additional field named
 `image_description`.
 
-![Batch Processing](assets/batch_processing.png)
+
 
 ---
 
